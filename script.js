@@ -37,5 +37,5 @@ window.addEventListener("mousemove", (e) => {
     const x = flashlightRect.right - lightRect.left;
     const y = flashlightRect.top - lightRect.top;
 
-    light.style.background = `radial-gradient(circle at ${x}px ${y}px, #e6e6e62f 0%, #69696971 50px, #010101e3 175px)`
+    light.style.background = `radial-gradient(circle at ${x}px ${y}px, #e6e6e62f 0%, #69696971 50px, #010101 175px)`
 });
