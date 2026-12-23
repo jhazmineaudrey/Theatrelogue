@@ -23,17 +23,32 @@
     <script src="script.js" defer></script>
   </head>
 <body>
-    <div id="LIGHT" class=""></div>
-    <img id="FLASHLIGHT" class="no-select " src="./assets/flashlight.png"/>
+    <div id="LIGHT" class="hidden"></div>
+    <img id="FLASHLIGHT" class="no-select" src="./assets/flashlight.png"/>
+        
     <main id="POSTERS-CONT">
+        <dialog id="INFOBOX">
+            <section id="INFO-MUSIC-AREA">
+                <iframe id="HADESTOWN-PLAYLIST" class="playlist" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/1J1yxODbNlqKbwRqJxYJUP?utm_source=generator&si=81db5e7a05764423" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe id="HEATHERS-PLAYLIST" class="playlist" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7II0zrt4MYaEEodoo3A575?utm_source=generator&theme=0&si=907343a4b7dc404e" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe id="EPIC-PLAYLIST" class="playlist" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/3HvgaZeBWbr7UjFeicPFRI?utm_source=generator&si=524d10ea4963470d" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe id="HAMILTON-PLAYLIST" class="playlist" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/1kCHru7uhxBUdzkm4gzRQc?utm_source=generator&si=6e8b9dfafbe04903" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe id="GREATGATSBY-PLAYLIST" class="playlist" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/1ROa0bSRzWi67kUyzfyfq6?utm_source=generator&si=1416a3e4734e4529" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </section>
+            <section id="INFO-DETAILS-AREA">
+                <h2 id="INFO-TITLE"> HADESTOWN </h2>
+                <p id="INFO-TITLE">Hadestown is a musical with music, lyrics, and book by Anaïs Mitchell. It blends versions of two ancient Greek myths, Orpheus and Eurydice and Hades and Persephone, to explore enduring and contemporary themes such as poverty and love.</p>
+                <sub>Credits to <a href="https://en.wikipedia.org/wiki">Wikipedia</a></sub>
+            </section>
+        </dialog>
         <article id="TOP-ROW">
-            <img src="./assets/HamiltonPoster.png" class="poster" alt="Poster for Hadestown!"/>
-            <img src="./assets/HadestownPoster.png" class="poster" alt="Poster for Hadestown!"/>
-            <img src="./assets/HeathersPoster.png" class="poster" alt="Poster for Hadestown!"/>
+            <img src="./assets/HamiltonPoster.png" class="poster" alt="Poster for Hamilton!" id="HAMILTON"/>
+            <img src="./assets/HadestownPoster.png" class="poster" alt="Poster for Hadestown!" id="HADESTOWN"/>
+            <img src="./assets/HeathersPoster.png" class="poster" alt="Poster for Heathers!" id="HEATHERS"/>
         </article>
         <article id="BOTTOM-ROW">
-            <img src="./assets/GreatGatsbyPoster.png" class="poster" alt="Poster for Hadestown!"/>
-            <img src="./assets/EpicPoster.png" class="poster" alt="Poster for Hadestown!"/>
+            <img src="./assets/GreatGatsbyPoster.png" class="poster" alt="Poster for Great Gatsby!" id="GREATGATSBY"/>
+            <img src="./assets/EpicPoster.png" class="poster" alt="Poster for Epic!"  id="EPIC"/>
         </article>
     </main>
 </body>
