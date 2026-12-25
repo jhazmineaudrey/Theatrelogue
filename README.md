@@ -6,7 +6,7 @@ An interactive website serving as a collection of musicals; where information is
 - A display of a bunch of musicals I know, dimmed out until a light is shined on it.
 
 **II. Flashlight Hover**
-- A flashlight that is moveable around the page using either your mouse or your arrow keys.
+- A flashlight that is moveable around the page using your mouse.
 
 **III. Information Pop-up**
 - Summarized relevant and important information regarding each musical is present and displayed via a record player that pops up at the bottom of your screen.
@@ -14,7 +14,7 @@ An interactive website serving as a collection of musicals; where information is
 
 ## How to Run
 1. Go to [this link](https://jhazmineaudrey.github.io/Theatrelogue/), no need to install anything on your device.
-2. Use either your mouse or arrow keys to move your flashlight around to shine a light on musical posters! Doing so will show a pop-up of their related information.
+2. Use your mouse to move your flashlight around to shine a light on musical posters! Doing so will show a pop-up of their related information.
 
 ## Tech Stack/Dependencies
 - HTML
@@ -22,4 +22,4 @@ An interactive website serving as a collection of musicals; where information is
 - JavaScript
 
 ## Screenshots
-*To be Added*
+<img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/c896d0e0-6128-4bc7-a312-f622de55ff74" />
