@@ -22,4 +22,5 @@ An interactive website serving as a collection of musicals; where information is
 - JavaScript
 
 ## Screenshots
-<img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/c896d0e0-6128-4bc7-a312-f622de55ff74" />
+<img width="1438" height="812" alt="image" src="https://github.com/user-attachments/assets/135880f9-baca-4473-8f50-e1e09e153d67" />
+
