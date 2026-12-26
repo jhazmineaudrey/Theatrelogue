@@ -86,7 +86,6 @@ function checkPosterModal(poster) {
                 p.hidden = false
             }
         })
-    
     if (poster.id === "HAMILTON") {
         title.textContent = "HAMILTON";
         desc.textContent = "Hamilton: An American Musical, known simply as Hamilton, is a sung-and-rapped-through biographical musical with music, lyrics, and a book by Lin-Manuel Miranda."
